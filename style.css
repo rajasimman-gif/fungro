@@ -1,0 +1,45 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F8FAFC;
+  color: #0F172A;
+}
+
+
+.hero {
+  background: linear-gradient(120deg, #4F46E5, #22C55E);
+  padding: 100px 0;
+}
+.hero h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.95;
+}
+footer {
+  background: #0F172A;
+  color: white;
+  padding: 30px 0;
+  margin-top: 40px;
+}
+
+.navbar {
+  background: white !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+.navbar-brand {
+  font-weight: 700;
+  color: #4F46E5 !important;
+}
+.nav-link {
+  color: #0F172A !important;
+  font-weight: 500;
+}
+.card {
+  border: none;
+  border-radius: 16px;
+}
+section {
+  padding: 80px 0;
+}
